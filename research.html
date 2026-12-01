@@ -32,25 +32,21 @@
 </tr>
 </tbody>
 </table>
-<p>Visual computing is a generic term for all computer science disciplines dealing with images and 3D models, such as computer graphics, image processing, visualization, computer vision, virtual and augmented reality, video processing, and computational visualistics. 
-Visual computing also includes aspects of pattern recognition, human computer interaction, machine learning and digital libraries. 
-The core challenges are the acquisition, processing, analysis and rendering of visual data (mainly images, video, and 3D models). 
-Application areas include industrial quality control, medical image processing and visualization, surveying, robotics, multimedia systems, virtual heritage, special effects in movies and television, and ludology. 
-Visual computing also includes digital art and digital media studies. (From <a href="https://en.wikipedia.org/wiki/Visual_computing">Wikipedia</a>)</p>
 <table width="100%" border="0">
 <tbody>
 <tr>
 <td width="70%">
-The Visual Computing Group (VCG) at NJUST spans research activities in Computer Vision, Computer Graphics, Image Processing, Virtual Reality, Augmented Reality, but also includes aspects of Pattern Recognition, and Machine Learning. 
-These different areas all focus on the processing of visual data (mainly 3DGS, point clouds, meshes, and images): acquisition, processing, representation, analysis, understanding, rendering, and security. 
-In our research, we view visual computing as a closed loop: analysis methods (i.e. computer vision) extract rich scene models from visual data (e.g. images, 3D shapes), and synthesis methods (i.e. computer graphics) convert those models back into observable visual data. 
-The two sides of this loop are mutually reinforcing: analysis of large-scale visual data helps to build/learn better synthesis methods (e.g. generative adversarial networks), and the outputs of those synthesis models help to build\/learn better analysis methods (e.g. synthetic training data for computer vision systems).
+
+The Visual Computing Group (VCG) at NJUST conducts research spanning computer vision, computer graphics, image processing, virtual reality, augmented reality, as well as related areas of pattern recognition and machine learning.
+Our research encompasses the entire pipeline of multimodal data processing in both real and virtual worlds, involving images, videos, point clouds, meshes, and 3D Gaussian Splatting (3DGS) representations. Specifically, we investigate data acquisition, processing, representation, analysis, understanding, rendering, generation, quality assessment, and security, providing fundamental theories and enabling technologies for emerging fields such as spatial intelligence, embodied intelligence, and augmented reality.
+We view visual computing as a closed-loop framework that integrates analysis and synthesis. Analysis-oriented approaches, such as computer vision, extract comprehensive scene representations from visual observations, including images and 3D geometry. Synthesis-oriented approaches, such as computer graphics, reconstruct observable visual data from these scene representations.
+These two components form a mutually reinforcing relationship. Large-scale visual data analysis facilitates the development and training of more effective synthesis algorithms, while the outputs of synthesis models, such as synthetic training datasets, provide valuable resources for the iterative improvement of analysis algorithms, particularly computer vision systems.
 </td>
 <td width="30%" height=""><img src="Images/R-VCS1.png" width="" height="" alt=""/></td>
 </tr>
 </tbody>
 </table>
-<p>Our work currently focuses on 1) <b>3D vison</b>, 2) <b>visual data synthesis and generation</b>, 3)  <b>visual data quality assessment</b>, 4) <b>virtual reality and augmented reality</b>, 5) <b>security and privacy in AIGC</b>.</p>
+<p>Our work currently focuses on 1) <b>3D vison</b>, 2) <b>multimodal data synthesis and generation</b>, 3)  <b>multimodal data quality assessment</b>, 4) <b>virtual reality and augmented reality</b>, 5) <b>AIGC security and privacy</b>.</p>
 <h1>3D Vison</h1>
 <div class="infoblock">
 <div class="blockcontent">
@@ -80,14 +76,14 @@ Currently, our research in the field of 3D vision mainly focuses on <b>3D unders
 </tr>
 </tbody>
 </table>
-<h1>Visual Data Synthesis and Generation</h1>
+<h1>Multimodal Data Synthesis and Generation</h1>
 <div class="infoblock">
 <div class="blockcontent">
-<p>Visual data synthesis and generation focuses on 3D modeling, data synthesis and generation.
+<p>Multimodal data synthesis and generation focuses on 3D modeling, data synthesis and generation.
 Research in 3D modeling traditionally encompasses geometric processing—such as point cloud denoising, sampling, and surface reconstruction—to transform raw sensor data into topologically consistent meshes or volumetric grids. 
 Modern advancements have shifted toward neural representations, utilizing Neural Radiance Fields (NeRF) and 3D Gaussian Splatting to encode complex scenes into continuous functions for photorealistic synthesis. 
 Parallelly, data synthesis and generation aim to generate high-quality synthetic images, textures, materials, and full 3D assets through procedural generation, generative models, and differentiable rendering. 
-Currently, our research in 3D modeling and data synthesis mainly focuses on <b>3D model processing</b>, <b>3D content generation</b>, and <b>multispectral image synthesis</b>.</p>
+Currently, our research in multimodal data synthesis and generation mainly focuses on <b>3D model processing</b>, <b>3D content generation</b>, and <b>multispectral image synthesis</b>.</p>
 </div></div>
 <table border="0">
 <tbody>
@@ -109,12 +105,12 @@ Currently, our research in 3D modeling and data synthesis mainly focuses on <b>3
 </tr>
 </tbody>
 </table>
-<h1>Visual Data Quality Assessment</h1>
+<h1>Multimodal Data Quality Assessment</h1>
 <div class="infoblock">
 <div class="blockcontent">
-<p>Visual data quality assessment focuses on designing objective and subjective metrics to quantify the perceived fidelity, geometric fidelity, structural integrity, and physical realism of digital content.
+<p>Multimodal data quality assessment focuses on designing objective and subjective metrics to quantify the perceived fidelity, geometric fidelity, structural integrity, and physical realism of digital content.
 This field bridges machine perception and human vision, providing theoretical guidance and quantitative tools for optimizing acquisition, transmission, and reconstruction systems in autonomous driving, 3D reconstruction, and immersive media.
-Currently, our research in visual information quality assessment mainly focuses on <b>point cloud quality assessment</b>, <b>AIGC quality assessment</b>, and <b>multispectral synthetic image quality assessment</b>.</p>
+Currently, our research in multimodal data quality assessment mainly focuses on <b>point cloud quality assessment</b>, <b>AIGC quality assessment</b>, and <b>multispectral synthetic image quality assessment</b>.</p>
 </div></div>
 <table border="0">
 <tbody>
@@ -143,10 +139,10 @@ At present, our research primarily covers four major directions: <b>spatial comp
 </tr>
 </tbody>
 </table>
-<h1>Security and Privacy in AIGC</h1>
+<h1>AIGC Security and Privacy</h1>
 <div class="infoblock">
 <div class="blockcontent">
-<p>AIGC Security and Privacy focuses on proactive defense and passive authentication mechanisms for generative visual content, striving to build trustworthy security infrastructure for the AIGC ecosystem. 
+<p>AIGC security and privacy focuses on proactive defense and passive authentication mechanisms for generative visual content, striving to build trustworthy security infrastructure for the AIGC ecosystem. 
 The explosive growth of AIGC technologies, together with generative paradigms such as diffusion models, NeRF and 3DGS, has lowered the barrier to creating visual content to an unprecedented level. 
 However, this has also triggered severe crises in generative content governance, including malicious tampering, unauthorized theft and Deepfake forgery.
 At present, our research primarily centers on <b>digital watermarking</b>, <b>tampering detection and localization</b> technologies for AIGC-generated visual content including images, NeRF and 3DGS.</p>
@@ -161,7 +157,7 @@ At present, our research primarily centers on <b>digital watermarking</b>, <b>ta
 </table>
 <div id="footer">
 <div id="footer-text">
-Page generated 2026-07-14 16:38:17 CST, by <a href="http://jemdoc.jaboc.net/">jemdoc</a>.
+Page generated 2026-12-01 20:53:50 CST, by <a href="http://jemdoc.jaboc.net/">jemdoc</a>.
 </div>
 </div>
 </td>
