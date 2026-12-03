@@ -371,3 +371,347 @@ table.imgtable, table.imgtable td {
     border: none;
     text-align: left;
 }
+
+/* =========================================
+1. 论文展示整体布局
+========================================= */
+
+.publication-table {
+display: block;
+width: 100%;
+margin: 15px 0;
+padding: 0;
+border: none;
+border-collapse: separate;
+box-sizing: border-box;
+}
+
+.publication-table tbody {
+display: block;
+width: 100%;
+}
+
+
+/* =========================================
+2. 单篇论文卡片
+========================================= */
+
+/* 卡片正常状态 */
+
+.publication-table .publication-item {
+display: grid;
+grid-template-columns: 200px minmax(0, 1fr);
+align-items: center;
+gap: 25px;
+
+padding: 14px;
+margin-bottom: 12px;
+
+background-color: #f3f3f1;
+border: 1px solid #e5e5e5;
+border-radius: 14px;
+box-sizing: border-box;
+
+transition: transform 0.2s ease,
+box-shadow 0.2s ease,
+background-color 0.2s ease,
+border-color 0.2s ease;
+}
+
+/* 鼠标悬停：卡片适度高亮 */
+
+.publication-table .publication-item:hover {
+transform: translateX(4px);
+background-color: #f5f8ff;
+border-color: #6688dd;
+
+box-shadow:
+-4px 0 0 #4477cc,
+0 0 0 1px rgba(68, 119, 204, 0.20),
+0 0 15px rgba(68, 119, 204, 0.25),
+0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* 消除 jemdoc 默认表格样式的影响 */
+
+.publication-table td {
+padding: 0;
+border: none;
+background: transparent;
+text-align: left;
+}
+
+
+/* =========================================
+3. 左侧论文图片
+========================================= */
+
+.pub-thumb {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 200px;
+}
+
+.pub-thumb img {
+display: block;
+width: 200px;
+height: 100px;
+
+object-fit: contain;
+background-color: #ffffff;
+
+border: none;
+border-radius: 8px;
+margin: 0;
+padding: 0;
+}
+
+
+/* =========================================
+4. 右侧论文信息
+========================================= */
+
+.pub-copy {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+
+gap: 5px;
+min-width: 0;
+padding: 0;
+text-align: left;
+}
+
+.pub-copy p {
+margin: 0;
+padding: 0;
+line-height: 1.5;
+overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+5. 作者信息
+========================================= */
+
+.pub-authors {
+font-size: 15px;
+font-weight: 400;
+color: #000000;
+}
+
+.pub-authors strong,
+.pub-authors b {
+font-weight: 700;
+color: #000000;
+}
+
+
+/* =========================================
+6. 论文标题
+========================================= */
+
+.pub-title {
+font-size: 16px;
+font-weight: 650;
+color: #252525;
+}
+
+/* 论文标题前的期刊及年份标识 */
+
+.pub-tag {
+font-size: 16px;
+font-weight: 700;
+color: #000000;
+margin-right: 4px;
+white-space: nowrap;
+transition: color 0.2s ease;
+}
+
+.publication-table .publication-item:hover .pub-tag {
+color: #4477cc;
+}
+
+/* 论文标题正常状态 */
+
+.publication-table .pub-title a {
+color: #0000FF;
+text-decoration: none;
+border-bottom: none;
+
+transition: color 0.2s ease;
+}
+
+/* 鼠标悬停：标题下划线高亮 */
+
+.publication-table .pub-title a:hover {
+color: #0000FF;
+text-decoration: underline;
+text-underline-offset: 3px;
+text-decoration-thickness: 1.5px;
+border-bottom: none;
+}
+
+
+/* =========================================
+7. 期刊、会议及年份
+========================================= */
+
+.pub-venue {
+font-size: 15px;
+font-weight: 400;
+color: #000000;
+}
+
+.pub-venue strong,
+.pub-venue b {
+color: #000000;
+font-weight: 600;
+}
+
+
+/* =========================================
+8. 论文相关链接按钮
+========================================= */
+
+.pub-actions {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+
+gap: 6px;
+margin-top: 5px;
+}
+
+/* 按钮正常状态 */
+
+.publication-table .pub-actions a {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+
+min-height: 25px;
+padding: 3px 11px;
+box-sizing: border-box;
+
+font-size: 12px;
+font-weight: 650;
+line-height: 1;
+letter-spacing: 0.035em;
+
+color: #000000;
+background-color: rgba(255, 255, 255, 0.6);
+
+border: 1px solid #c9ccc7;
+border-radius: 999px;
+
+text-decoration: none;
+white-space: nowrap;
+
+transition: color 0.2s ease,
+background-color 0.2s ease,
+border-color 0.2s ease,
+box-shadow 0.2s ease,
+transform 0.2s ease;
+}
+
+/* 鼠标悬停：按钮适度高亮 */
+
+.publication-table .pub-actions a:hover {
+color: #0000FF;
+background-color: #e8efff;
+border-color: #6688dd;
+
+box-shadow:
+0 0 0 1px rgba(68, 119, 204, 0.15),
+0 0 10px rgba(68, 119, 204, 0.35);
+
+transform: translateY(-1px);
+text-decoration: none;
+}
+
+/* 鼠标点击效果 */
+
+.publication-table .pub-actions a:active {
+transform: translateY(0);
+background-color: #d8e4ff;
+}
+
+/* 键盘访问时的高亮效果 */
+
+.publication-table .pub-actions a:focus-visible {
+outline: 2px solid #6688dd;
+outline-offset: 2px;
+}
+
+.publication-table .pub-title a:focus-visible {
+outline: 2px solid #6688dd;
+outline-offset: 3px;
+}
+
+
+/* =========================================
+9. 移动端响应式布局
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+.publication-table .publication-item {
+grid-template-columns: minmax(0, 1fr);
+gap: 12px;
+padding: 12px;
+}
+
+.publication-table .publication-item:hover {
+transform: none;
+}
+
+.pub-thumb {
+width: 100%;
+}
+
+.pub-thumb img {
+width: 200px;
+height: 100px;
+max-width: 100%;
+object-fit: contain;
+}
+
+.pub-copy {
+width: 100%;
+}
+
+.pub-title {
+font-size: 14px;
+}
+
+.pub-authors,
+.pub-venue {
+font-size: 13px;
+}
+
+.pub-actions {
+gap: 5px;
+}
+}
+
+
+/* =========================================
+10. 减少动态效果（辅助访问）
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+.publication-table .publication-item,
+.publication-table .pub-title a,
+.publication-table .pub-actions a {
+transition: none;
+}
+
+.publication-table .publication-item:hover,
+.publication-table .pub-actions a:hover {
+transform: none;
+}
+}
