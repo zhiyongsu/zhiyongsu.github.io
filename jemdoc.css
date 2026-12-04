@@ -515,7 +515,7 @@ color: #000000;
 
 .pub-title {
 font-size: 16px;
-font-weight: 650;
+font-weight: 550;/* 论文标题粗细 */
 color: #252525;
 }
 
