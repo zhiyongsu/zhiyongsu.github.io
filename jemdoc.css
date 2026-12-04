@@ -715,3 +715,114 @@ transition: none;
 transform: none;
 }
 }
+
+
+/* =========================================
+11. 论文年份导航与页内锚点
+========================================= */
+
+/* 单行年份导航：滚动时固定在页面顶部 */
+.pub-year-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 6px;
+    margin: 12px 0 20px;
+    padding: 10px 8px;
+    box-sizing: border-box;
+    background-color: #f1f1f1;
+    border-bottom: 1px solid #d8d8d8;
+    overflow-x: auto;
+}
+
+.pub-year-nav a {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 10px;
+    color: #000000;
+    background-color: #ffffff;
+    border: 1px solid #c9ccc7;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.5;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: color 0.2s ease,
+                background-color 0.2s ease,
+                border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.pub-year-nav a:hover,
+.pub-year-nav a:focus-visible {
+    color: #0000FF;
+    background-color: #e8efff;
+    border-color: #6688dd;
+    box-shadow: 0 0 8px rgba(68, 119, 204, 0.25);
+    text-decoration: none;
+}
+
+.pub-year-nav a:focus-visible {
+    outline: 2px solid #6688dd;
+    outline-offset: -2px;
+}
+
+/* 年份标题：与原 jemdoc 的红色标题风格保持一致 */
+.pub-year-heading {
+    color: #B80000;
+    font-size: 125%;
+    margin-top: 1em;
+    margin-bottom: 0.3em;
+    border-bottom: 1px solid #aaaaaa;
+}
+
+/* 给固定导航栏预留空间，避免跳转后遮挡年份标题 */
+.pub-year-heading,
+.pub-section-anchor {
+    scroll-margin-top: 85px;
+}
+
+/* 点击导航后强调对应年份标题 */
+.pub-year-heading:target,
+.pub-section-anchor:target {
+    border-bottom-color: #6688dd;
+}
+
+/* 平滑的页内跳转 */
+html {
+    scroll-behavior: smooth;
+}
+
+@media screen and (max-width: 600px) {
+    .pub-year-nav {
+        gap: 5px;
+        padding: 8px 4px;
+    }
+
+    .pub-year-nav a {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .pub-year-nav a {
+        transition: none;
+    }
+}
+
+@media print {
+    .pub-year-nav {
+        display: none;
+    }
+}
